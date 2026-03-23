@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@agberohq/oja": "^0.0.11"
+  }
+}
